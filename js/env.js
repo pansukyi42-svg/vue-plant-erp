@@ -11,7 +11,7 @@
 // =====================================================================
 window.ERPEnv = {
   APP_MODE: 'supabase',
-  SUPABASE_URL: 'https://YOUR_PROJECT_REF.supabase.co',
+  SUPABASE_URL: 'https://ussjbhlgckvgftunrwfu.supabase.co',
   SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_CjpuhjXXexci7BqlBfjEqA_vVkUEjj-',
   RECEIPT_BUCKET: 'receipts',
   MAX_RECEIPT_MB: 10,
